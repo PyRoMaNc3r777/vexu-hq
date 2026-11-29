@@ -1,7 +1,7 @@
 {
  "v": 1,
  "universeId": 10563114921,
- "updated": "2026-11-29T01:24:42.748862+00:00",
+ "updated": "2026-11-29T08:54:12.149017+00:00",
  "events": [
   {
    "id": "5497198185256452756",
@@ -32,6 +32,21 @@
    "end": "2026-12-02T17:00:16.854+00:00",
    "status": "active",
    "updated": "2026-11-21T15:57:14.05+00:00"
+  },
+  {
+   "id": "5136215816397783676",
+   "title": "🌨️ A Strange Chill",
+   "subtitle": "Who left these tracks? 🐾",
+   "description": "❄️ A cold wind is sweeping through Steal an Egg, and the first snow has arrived. A winter unlike any we’ve seen is on its way.\n\nPlayers have spotted enormous hoofprints in the fresh snow. Has the creature Dr. Scramble captured found its way out? 👀",
+   "host": "and Collect Rare Pets",
+   "verified": true,
+   "categories": [
+    "newContent"
+   ],
+   "start": "2026-12-05T15:00:45.931+00:00",
+   "end": "2026-12-10T06:00:45.931+00:00",
+   "status": "active",
+   "updated": "2026-11-29T05:11:10.554+00:00"
   }
  ]
 }
