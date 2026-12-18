@@ -1,7 +1,7 @@
 {
  "v": 1,
  "universeId": 10563114921,
- "updated": "2026-12-17T23:09:22.288149+00:00",
+ "updated": "2026-12-18T02:15:22.259180+00:00",
  "events": [
   {
    "id": "2224579986505990925",
@@ -20,9 +20,9 @@
   },
   {
    "id": "7933354412345524838",
-   "title": "TRADING IS COMING!",
-   "subtitle": "SAVE CHRISTMAS & TRADE!",
-   "description": "🎁 Trading is coming to Steal an Egg NEXT WEEK!\n\nBut there’s one problem… Krampus has captured Santa and stolen the Trade Hub Snow Globe!\n\nYou’ll need to storm Krampus Castle, defeat Krampus and free Santa to unlock the Trade Hub! 🎄",
+   "title": "Krampus Is Coming",
+   "subtitle": "SAVE CHRISTMAS ",
+   "description": "Krampus has captured Santa and invaded the christmas world.\n\nStorm Krampus Castle, defeat Krampus and free Santa",
    "host": "and Collect Rare Pets",
    "verified": true,
    "categories": [
@@ -31,7 +31,7 @@
    "start": "2026-12-19T15:00:31.652+00:00",
    "end": "2026-12-23T19:00:31.652+00:00",
    "status": "active",
-   "updated": "2026-12-12T16:19:17.242+00:00"
+   "updated": "2026-12-17T23:22:58.761+00:00"
   }
  ]
 }
