@@ -1,7 +1,7 @@
 {
  "v": 1,
  "universeId": 10563114921,
- "updated": "2026-12-19T13:35:10.085109+00:00",
+ "updated": "2026-12-19T17:49:58.904805+00:00",
  "events": [
   {
    "id": "2224579986505990925",
@@ -32,6 +32,36 @@
    "end": "2026-12-23T19:00:31.652+00:00",
    "status": "active",
    "updated": "2026-12-17T23:22:58.761+00:00"
+  },
+  {
+   "id": "5054695509929886348",
+   "title": "Christmas Admin Abuse #1",
+   "subtitle": "Admin Abuse",
+   "description": "🎄 CHRISTMAS ADMIN ABUSE – PART 1🎄\n\nTo celebrate Christmas, we’re hosting 3 Admin Abuse events over 3 consecutive days!\n\n🎅 Part 1 – December 24th  \n🎁 Part 2 – December 25th  \n⛄ Part 3 – December 26th  \n\nCome celebrate Christmas with us in Steal an Egg and get your hands on some awesome gifts! 🎁",
+   "host": "and Collect Rare Pets",
+   "verified": true,
+   "categories": [
+    "newContent"
+   ],
+   "start": "2026-12-24T15:00:33.569+00:00",
+   "end": "2026-12-24T16:00:33.569+00:00",
+   "status": "active",
+   "updated": "2026-12-19T16:04:39.518+00:00"
+  },
+  {
+   "id": "7039678073853313655",
+   "title": "Krampus Final Showdown",
+   "subtitle": "Christmas ADMIN ABUSE",
+   "description": "⚔️ KRAMPUS SHOWDOWN 🎄\n\nDr. Scramble has taken control of Krampus mind, and they’re returning on Christmas Day for one final showdown!\n\nTeam up with your friends on December 25th to stop Dr. Scramble & Krampus and save Christmas!\n\n🎁 We’ll also be hosting special Christmas Admin Abuse - Part 2 that same day, so make sure to come celebrate with us and get some awesome gifts!",
+   "host": "and Collect Rare Pets",
+   "verified": true,
+   "categories": [
+    "newContent"
+   ],
+   "start": "2026-12-25T15:00:33.569+00:00",
+   "end": "2026-12-29T17:00:33.569+00:00",
+   "status": "active",
+   "updated": "2026-12-19T16:10:49.116+00:00"
   }
  ]
 }
