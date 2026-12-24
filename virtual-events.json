@@ -1,23 +1,8 @@
 {
  "v": 1,
  "universeId": 10563114921,
- "updated": "2026-12-24T15:09:03.763099+00:00",
+ "updated": "2026-12-24T20:37:37.114191+00:00",
  "events": [
-  {
-   "id": "7933354412345524838",
-   "title": "Krampus Is Coming",
-   "subtitle": "SAVE CHRISTMAS ",
-   "description": "Krampus has captured Santa and invaded the christmas world.\n\nStorm Krampus Castle, defeat Krampus and free Santa",
-   "host": "and Collect Rare Pets",
-   "verified": true,
-   "categories": [
-    "newContent"
-   ],
-   "start": "2026-12-19T15:00:31.652+00:00",
-   "end": "2026-12-21T19:00:31.652+00:00",
-   "status": "active",
-   "updated": "2026-12-21T18:36:58.652+00:00"
-  },
   {
    "id": "5054695509929886348",
    "title": "Christmas Admin Abuse #1",
@@ -32,6 +17,21 @@
    "end": "2026-12-24T16:00:33.569+00:00",
    "status": "active",
    "updated": "2026-12-19T16:04:39.518+00:00"
+  },
+  {
+   "id": "144810960482337363",
+   "title": "Christmas Admin Abuse #1",
+   "subtitle": "🎄 ANOTHER AA 🎄",
+   "description": "🎄 CHRISTMAS ADMIN ABUSE – PART 1.5🎄\n\nTo celebrate Christmas, we’re hosting 3 Admin Abuse events over 3 consecutive days!\n\n🎅 Part 1 – December 24th  \n🎁 Part 2 – December 25th  \n⛄ Part 3 – December 26th  \n\nCome celebrate Christmas with us in Steal an Egg and get your hands on some awesome gifts! 🎁",
+   "host": "and Collect Rare Pets",
+   "verified": true,
+   "categories": [
+    "newContent"
+   ],
+   "start": "2026-12-25T01:00:18.443+00:00",
+   "end": "2026-12-25T02:00:18.443+00:00",
+   "status": "active",
+   "updated": "2026-12-24T16:08:00.178+00:00"
   },
   {
    "id": "1941541929177186935",
