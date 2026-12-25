@@ -1,7 +1,7 @@
 {
  "v": 1,
  "universeId": 10563114921,
- "updated": "2026-12-25T14:38:04.220619+00:00",
+ "updated": "2026-12-25T20:07:19.959911+00:00",
  "events": [
   {
    "id": "5054695509929886348",
@@ -62,6 +62,21 @@
    "end": "2026-12-29T17:00:33.569+00:00",
    "status": "active",
    "updated": "2026-12-19T16:10:49.116+00:00"
+  },
+  {
+   "id": "6799094475846189650",
+   "title": "New Biome is Coming!",
+   "subtitle": "💎 A hidden world awaits…",
+   "description": "Deep beneath the surface lies a breathtaking cavern filled with glowing crystals, mysterious eggs and brand-new pets waiting to be discovered! ✨",
+   "host": "and Collect Rare Pets",
+   "verified": true,
+   "categories": [
+    "newContent"
+   ],
+   "start": "2027-01-01T15:00:25.52+00:00",
+   "end": "2027-01-07T15:00:25.52+00:00",
+   "status": "active",
+   "updated": "2026-12-25T17:10:34.601+00:00"
   }
  ]
 }
