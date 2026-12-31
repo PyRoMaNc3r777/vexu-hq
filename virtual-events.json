@@ -1,7 +1,7 @@
 {
  "v": 1,
  "universeId": 10563114921,
- "updated": "2026-12-30T22:59:56.244730+00:00",
+ "updated": "2026-12-31T03:32:30.814464+00:00",
  "events": [
   {
    "id": "7039678073853313655",
@@ -17,6 +17,21 @@
    "end": "2026-12-29T17:00:33.569+00:00",
    "status": "active",
    "updated": "2026-12-19T16:10:49.116+00:00"
+  },
+  {
+   "id": "8803422334424842903",
+   "title": "NEW YEARS PARTY 🥳",
+   "subtitle": "Celebrate 2027 with us!",
+   "description": "🕛 MIDNIGHT (Your Local Time)\nJoin us as the clock strikes midnight on January 1st to receive an exclusive Firework Mutation!\n\n🎉 JANUARY 1ST AT 10 AM EST \nMissed midnight? We're throwing another party at our usual Admin Abuse time, so you can still get your Firework Mutation!\n\n🎇 Attend BOTH parties to get 2x Firework Mutations!",
+   "host": "and Collect Rare Pets",
+   "verified": true,
+   "categories": [
+    "newContent"
+   ],
+   "start": "2027-01-01T15:00:40.668+00:00",
+   "end": "2027-01-01T16:00:40.668+00:00",
+   "status": "active",
+   "updated": "2026-12-30T23:49:07.887+00:00"
   },
   {
    "id": "6799094475846189650",
